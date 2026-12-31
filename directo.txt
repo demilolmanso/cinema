@@ -1,0 +1,10 @@
+# FUNCION PARA TODAS LAS SALAS
+# Va en la misma carpeta que el index.html del cine.
+# Para transmitir: pega el enlace de YouTube en una linea nueva, debajo de todo, y guarda.
+# Sirve con directos no listados. En unos 30 segundos aparece en todas las salas comunes.
+# Para terminar: borra esa linea y guarda.
+#
+# Tambien puedes cambiar el cartel: escribe el texto en su propia linea. Ejemplo:
+# Hoy a las 22, funcion en vivo
+#
+# Las lineas que empiezan con # no se leen.
